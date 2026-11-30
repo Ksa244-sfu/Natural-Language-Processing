@@ -1,0 +1,100 @@
+﻿English: https://ebookcentral-proquest-com.proxy.lib.sfu.ca/lib/sfu-ebooks/reader.action?docID=5660241&c=RVBVQg&ppg=43 
+Latin: https://www.thelatinlibrary.com/ovid/ovid.met1.shtml 
+Metamorphoses by Ovid
+1. {“la”: ” In nova fert animus mutatas dicere formas corpora.”, “en”: “Of bodies changed to other forms I tell.”},
+2. {“la”: ”Adspirate meis primaque ab origine mundi.”, “en”: “Inspire my enterprise and lead my layIn one continuous song from nature’s first. ”},
+3. {“la”: ” Di, coeptis (nam vos mutastis et illas.)”, “en”: “You Gods, who have yourselves wrought every change.”},
+
+
+https://www.loebclassics.com/display/ovid-metamorphoses/1916/pb_LCL042.61.xml?amp;rskey=xAejVV&readMode=reader
+Metamorphoses by Ovid
+4. {“la”: ”Regia Solis erat sublimibus alta columnis, clara micante auro flammasque imitante pyropo, cuius ebur nitidum fastigia summa tegebat, argenti bifores radiabant lumine valvae. ”, “en”: “The palace of the Sun stood high on lofty columns, bright with glittering gold and bronze that shone like fire. Gleaming ivory crowned the gables above; the double folding doors were radiant with burnished silver.”},
+
+
+5. {“la”: “Nam Mulciber illic aequora caelarat medias cingentia terras terrarumque orbem caelumque.”, “en”: “For upon the doors Mulciber had carved in relief the waters that enfold the central earth, the circle of the lands and the sky that overhangs the lands.”},
+
+
+6. {“la”: ”Caeruleos habet unda deos, Tritona canorum Proteaque ambiguum ballaenarumque prementem Aegaeona suis inmania terga lacertis.”, “en”: “The sea holds the dark-hued gods: tuneful Triton, changeful Proteus, and Aegaeon, whose strong arms can overpower huge whales.”},
+
+
+7. {“la”: ”Doridaque et natas, quarum pars nare videtur, pars in mole sedens viridis siccare capillos, pisce vehi quaedam. ”, “en”: “Doris and her daughters, some of whom are shown swimming through the water, some sitting on a rock drying their green hair, and some riding on fishes.”},
+
+
+8. {“la”: ”Facies non omnibus una, non diversa tamen, qualem decet esse sororum.”, “en”: “They have not all the same appearance, and yet not altogether different; as it should be with sisters.”},
+
+
+9. {“la”: ”Terra viros urbesque gerit silvasque ferasque fluminaque et nymphas et cetera numina ruris.”, “en”: “The land has men and cities, woods and beasts, rivers, nymphs and other rural deities.”},
+
+
+10. {“la”: ”Haec super inposita est caeli fulgentis imago, signaque sex foribus dextris totidemque sinistris.”, “en”: “ Above these scenes was placed a representation of the shining sky, six signs of the zodiac on the right-hand doors, and six signs on the left. ”},
+
+
+11. {“la”: ”Quo simul adclivi Clymeneia limite proles venit et intravit dubitati tecta parentis.”, “en”: “Now when Clymene’s son had climbed the steep path which leads thither, and had come beneath the roof of his sire whose fatherhood had been questioned.”},
+
+
+12. {“la”: ”Protinus ad patrios sua fert vestigia vultus consistitque procul.”, “en”: “Straightway he turned him to his father’s face, but halted some little space away.”},
+
+
+English: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cicero/de_Natura_Deorum/1A*.html
+
+
+Latin: https://www.thelatinlibrary.com/cicero/nd1.shtml 
+De Natura Deorum by Cicero 
+
+
+13. {“la”: ”Multum autem fluxisse video de libris nostris, quos compluris brevi tempore edidimus.”, “en”: “I observe however that a great deal of talk has been current about the large number of books that I have produced within a short space of time.”},
+
+
+14. {“la”: ”Multis etiam sensi mirabile videri eam nobis potissimum probatam esse philosophiam, quae lucem eriperet et quasi noctem quandam rebus offunderet, desertaeque disciplinae et iam pridem relictae patrocinium necopinatum a nobis esse susceptum.”, “en”: “Many also, as I have noticed, are surprised at my choosing to espouse a philosophy that in their view robs the world of daylight and floods it with a darkness as of night; and they wonder at my coming forward so unexpectedly as the champion of a derelict system and one that has long been given up.”},
+
+
+15. {“la”: ” Eoque me minus instituti mei paenitet, quod facile sentio, quam multorum non modo discendi, sed etiam scribendi studia commoverim.”, “en”: “And I am the less inclined to repent of my undertaking because I can clearly perceive that a number of my readers have been stimulated not only to study but to become authors themselves.”},
+
+
+16. {“la”: ”Complures enim Graecis institutionibus eruditi ea, quae didicerant, cum civibus suis communicare non poterant, quod illa, quae a Graecis accepissent.”, “en”: “A great many accomplished students of Greek learning were unable to share their acquisitions with their fellow-citizens.”},
+
+
+17. {“la”: ”Eui fere non philosophorum iudicia, sed delirantium somnia. ”, “en”: “I have given a rough account of what are more like the dreams of madmen than the considered opinions of philosophers.”},
+
+
+18. {“la”: ”Nec enim multo absurdiora sunt ea, quae poetarum vocibus fusa ipsa suavitate nocuerunt.”, “en”: “For they are little less absurd than the outpourings of the poets, harmful as these have been owing to the mere charm of their style.”},
+
+
+19. {“la”: ”Nam a natura habemus omnes omnium gentium speciem nullam aliam nisi humanam deorum.”, “en”: “From nature all men of all races derive the notion of gods as having human shape and none other.”},
+
+
+20. {“la”: ”Sed ne omnia revocentur ad primas notiones, ratio hoc idem ipsa declarat.”, “en”: “But not to make primary concepts the sole test of all things, reason itself delivers the same pronouncement. ”},
+
+
+21. {“la”: ” Quanti autem haec philosophia aestimandast, cui tamquam aniculis, et his quidem indoctis, fato fieri videantur omnia.”, “en”: “But what value can be assigned to a philosophy which thinks that everything happens by fate? ”},
+
+
+https://www.thelatinlibrary.com/pliny.ep1.html
+Letters of Pliny the Younger
+
+
+22. {“la”: ”Frequenter hortatus es, ut epistulas, si quas paulo curatius scripsissem, colligerem publicaremque. ”, “en”: “You have frequently urged me to collect and publish the letters, if I had written them with a little more care. ”},
+
+
+23. {“la”: ”Quia tardiorem adventum tuum prospicio, librum quem prioribus epistulis promiseram exhibeo. ”, “en”: “Since I foresee your delayed arrival, I am presenting the book which I had promised in my previous letters.  ”},
+
+
+24. {“la”: ”Nec materia ipsa huic — vereor ne improbe dicam — aemulationi repugnavit: erat enim prope tota in contentione dicendi, quod me longae desidiae indormientem excitavit, si modo is sum ego qui excitari possim.  ”, “en”: “Nor did the subject itself — I fear I may say it improperly — resist this emulation: for it was almost entirely in the contention of speech, which roused me from the slumber of long indolence, if only I am capable of being roused. ”},
+
+
+25. {“la”: ”Nec est quod putes me sub hac exceptione veniam postulare.  ”, “en”: “ Nor is there any reason for you to think that I should ask pardon under this exception. ”},
+
+
+26. {“la”: ”Nam ego quoque simili nutu ac renutu respondere voto tuo possum. ”, “en”: “For I too can respond to your wish with a similar nod and refusal. ”},
+
+
+27. {“la”: ” Ludere me putas? serio peto.”, “en”: “ Do you think I am joking? I ask seriously.  ”},
+
+
+28. {“la”: ” Iacturam gravissimam feci, si iactura dicenda est tanti viri amissio.  ”, “en”: “ I have suffered a very heavy loss, if the loss of so great a man is to be called a loss.  ”},
+
+
+29. {“la”: ”Consulis an existimem te in tribunatu causas agere debere.  ”, “en”: “Consul, do I think that you ought to plead cases in the tribuneship?  ”},
+
+
+30. {“la”: ”Rogo cures, quanti aequum est emat; ita enim delectabit emisse.  ”, “en”: “I beg you to take care that he buys it for a fair price; for he will be so pleased to have bought it.  ”},
